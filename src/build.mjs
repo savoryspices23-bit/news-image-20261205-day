@@ -139,7 +139,7 @@ const html = `<!DOCTYPE html>
   <div class="kicker">The world in one day</div>
   <div class="meta"><b>${storyCount} stories · 6 continents</b><br>Every story dated ${DAY.short}<br>Times UTC unless noted</div>
   <h1>${DAY.weekday} ${DAY.date}</h1>
-  <div class="dek"><b>Missiles hit Kyiv and the Kaniv dam</b> · Hostages at Pakistan's Reko Diq mine · Gambia votes · 26 die in Fujian tunnel fire</div>
+  <div class="dek"><b>Missiles hit Kyiv and the Kaniv dam</b> · Hostages at Pakistan's Reko Diq mine · Gambia votes by marble · MI6: 600,000+ Russian troops killed</div>
 </header>
 <div class="rule"></div>
 <section class="stats">
